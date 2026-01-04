@@ -1,146 +1,162 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Monzer Mohamed | Engineering & AI Portfolio</title>
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
-    body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
-    .hero-gradient { background: linear-gradient(135deg, #0f172a, #1e293b); }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monzer Mohamed | Engineering & AI Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%); }
+    </style>
 </head>
-
 <body class="bg-gray-50 text-gray-900">
 
-<!-- NAV -->
-<nav class="fixed w-full bg-white/80 backdrop-blur shadow-sm z-50">
-  <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
-    <span class="font-bold text-blue-600 text-xl">MONZER</span>
-    <div class="hidden md:flex gap-6 text-sm font-medium">
-      <a href="#about" class="hover:text-blue-600">About</a>
-      <a href="#education" class="hover:text-blue-600">Education</a>
-      <a href="#skills" class="hover:text-blue-600">Skills</a>
-      <a href="#projects" class="hover:text-blue-600">Projects</a>
-      <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg">Contact</a>
-    </div>
-  </div>
-</nav>
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter text-blue-600">MONZER.M</span>
+            <div class="space-x-6 hidden md:flex font-medium text-sm uppercase">
+                <a href="#about" class="hover:text-blue-600 transition">About</a>
+                <a href="#education" class="hover:text-blue-600 transition">Education</a>
+                <a href="#skills" class="hover:text-blue-600 transition">Skills</a>
+                <a href="#impact" class="hover:text-blue-600 transition">Impact</a>
+                <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
 
-<!-- HERO -->
-<section class="hero-gradient text-white pt-32 pb-24 px-4">
-  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-    <div>
-      <h1 class="text-5xl font-bold mb-4">Monzer Mohamed</h1>
-      <p class="text-xl text-gray-300 mb-6">
-        Electronics Engineering Student • AI Learner • Humanitarian Multimedia Creator
-      </p>
-      <div class="flex gap-4 text-sm">
-        <span class="bg-white/10 px-4 py-2 rounded-full">
-          <i class="fa-solid fa-location-dot text-blue-400"></i> Cairo, Egypt
-        </span>
-        <span class="bg-white/10 px-4 py-2 rounded-full">
-          <i class="fa-solid fa-graduation-cap text-blue-400"></i> Engineering Background
-        </span>
-      </div>
-    </div>
-    <div class="flex justify-center">
-      <img src="https://via.placeholder.com/350"
-           class="rounded-2xl shadow-2xl border-4 border-blue-500/30"
-           alt="Monzer Mohamed">
-    </div>
-  </div>
-</section>
+    <section class="hero-gradient text-white pt-32 pb-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/3">
+                <div class="w-64 h-64 rounded-2xl border-4 border-blue-500/30 overflow-hidden shadow-2xl">
+                    <img src="https://via.placeholder.com/400x400?text=Monzer+Mohamed" alt="Monzer Mohamed" class="w-full h-full object-cover">
+                </div>
+            </div>
+            <div class="md:w-2/3 space-y-6">
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight">Monzer Mohamed</h1>
+                <p class="text-xl text-gray-300 font-light max-w-2xl">
+                    Electronics Engineering Student | AI Enthusiast | Humanitarian Multimedia Creator.
+                </p>
+                <div class="flex gap-4 pt-4">
+                    <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full text-sm">
+                        <i class="fas fa-map-marker-alt text-blue-400"></i> Cairo, Egypt
+                    </div>
+                    <div class="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-full text-sm">
+                        <i class="fas fa-graduation-cap text-blue-400"></i> Engineering Candidate
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- ABOUT -->
-<section id="about" class="py-20 px-4">
-  <div class="max-w-4xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-8">About Me</h2>
-    <p class="text-gray-700 leading-relaxed bg-white p-8 rounded-2xl shadow-sm">
-      I was selected among the <strong>top 50 students nationwide in Sudan</strong> through a highly competitive academic screening.
-      I completed six semesters of Electronics Engineering before my studies were suspended due to conflict.
-      During this period, I redirected my focus toward <strong>Python programming, Artificial Intelligence</strong>,
-      and applied technology for humanitarian and social impact.
-    </p>
-  </div>
-</section>
+    <section id="about" class="py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <h2 class="text-3xl font-bold">The Narrative of Resilience</h2>
+            <p class="text-lg text-gray-600 leading-relaxed italic">
+                "If my life were a novel, its title would be 'The Fall of the Genius'. I decided to rewrite the last chapter and look for a different ending instead of stopping at the fall."
+            </p>
+            <p class="text-gray-700 leading-relaxed text-left bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
+                Identified as one of the <strong>top 50 students nationwide</strong> in Sudan through a highly selective screening process[cite: 20, 80]. Despite my academic journey in Electronics Engineering being interrupted by conflict, I have dedicated this pause to intensive personal development in <strong>Artificial Intelligence and Python programming</strong>, bridging the gap between hardware engineering and intelligent automation[cite: 13, 92, 93].
+            </p>
+        </div>
+    </section>
 
-<!-- EDUCATION -->
-<section id="education" class="py-20 bg-gray-100 px-4">
-  <div class="max-w-6xl mx-auto">
-    <h2 class="text-3xl font-bold text-center mb-12">Education</h2>
-    <div class="grid md:grid-cols-2 gap-8">
-      <div class="bg-white p-8 rounded-2xl shadow border-l-4 border-blue-600">
-        <h3 class="font-bold text-xl">BSc Electronics Engineering</h3>
-        <p class="text-gray-600">Sudan University of Science & Technology</p>
-        <p class="text-sm text-gray-500 mt-2">2019 – 2023 (Suspended)</p>
-        <ul class="mt-4 text-sm text-gray-700 list-disc list-inside">
-          <li>Completed 6 academic semesters</li>
-          <li>Secretary General – Student Union</li>
-        </ul>
-      </div>
+    <section id="education" class="py-20 bg-gray-100 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">Education & Leadership</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-600">
+                    <span class="text-blue-600 font-bold text-sm">2019 - 2023 (Suspended)</span>
+                    <h3 class="text-xl font-bold mt-2">BSc Electronics Engineering</h3>
+                    <p class="text-gray-600 mb-4">Sudan University of Science and Technology [cite: 10]</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• Completed 6 full semesters of intensive engineering coursework[cite: 12].</li>
+                        <li>• <strong>Secretary General of Student Union:</strong> Represented student interests and facilitated dialogue with university leadership.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm border-l-4 border-green-600">
+                    <span class="text-green-600 font-bold text-sm">2010 - 2019</span>
+                    <h3 class="text-xl font-bold mt-2">Specialized School for Giftedness</h3>
+                    <p class="text-gray-600 mb-4">Sudan National Excellence Program [cite: 18]</p>
+                    <ul class="text-sm text-gray-700 space-y-2">
+                        <li>• Top 50 nationwide based on IQ and mathematical reasoning.</li>
+                        <li>• Graduated with honors in the <strong>Top 20%</strong> of the national class.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-      <div class="bg-white p-8 rounded-2xl shadow border-l-4 border-green-600">
-        <h3 class="font-bold text-xl">National Program for Gifted Students</h3>
-        <p class="text-gray-600">Sudan</p>
-        <p class="text-sm text-gray-500 mt-2">Top 50 nationwide</p>
-        <ul class="mt-4 text-sm text-gray-700 list-disc list-inside">
-          <li>High-level mathematical & logical training</li>
-          <li>Graduated within top 20%</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
+    <section id="skills" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-12">Technical Arsenal</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fas fa-brain text-3xl text-blue-600 mb-4"></i>
+                    <h4 class="font-bold">AI & ML</h4>
+                    <p class="text-xs text-gray-500 mt-2">Google Cloud & DeepLearning.AI [cite: 34, 35]</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fab fa-python text-3xl text-blue-500 mb-4"></i>
+                    <h4 class="font-bold">Python</h4>
+                    <p class="text-xs text-gray-500 mt-2">Univ. of Michigan Certified [cite: 38, 168]</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fas fa-video text-3xl text-purple-600 mb-4"></i>
+                    <h4 class="font-bold">Multimedia</h4>
+                    <p class="text-xs text-gray-500 mt-2">Adobe Premiere Pro Expert [cite: 62]</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition">
+                    <i class="fas fa-table text-3xl text-green-600 mb-4"></i>
+                    <h4 class="font-bold">Data Management</h4>
+                    <p class="text-xs text-gray-500 mt-2">ICDL Base & MS Excel [cite: 41, 339]</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- SKILLS -->
-<section id="skills" class="py-20 px-4">
-  <div class="max-w-6xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-12">Skills</h2>
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-      <div class="bg-white p-6 rounded-xl shadow"><i class="fa-brain fa-solid text-3xl text-blue-600"></i><p class="mt-2 font-semibold">AI & ML</p></div>
-      <div class="bg-white p-6 rounded-xl shadow"><i class="fa-python fa-brands text-3xl text-yellow-500"></i><p class="mt-2 font-semibold">Python</p></div>
-      <div class="bg-white p-6 rounded-xl shadow"><i class="fa-video fa-solid text-3xl text-purple-600"></i><p class="mt-2 font-semibold">Multimedia</p></div>
-      <div class="bg-white p-6 rounded-xl shadow"><i class="fa-table fa-solid text-3xl text-green-600"></i><p class="mt-2 font-semibold">Data & Excel</p></div>
-    </div>
-  </div>
-</section>
+    <section id="impact" class="py-20 bg-blue-600 text-white px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center text-white">Global Impact & Humanitarian Work</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/10 p-6 rounded-xl border border-white/20">
+                    <h4 class="font-bold text-xl mb-2">United Nations Volunteers</h4>
+                    <p class="text-sm text-gray-200">Multimedia Content Creator for global humanitarian campaigns[cite: 25, 97].</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-xl border border-white/20">
+                    <h4 class="font-bold text-xl mb-2">Translators Without Borders</h4>
+                    <p class="text-sm text-gray-200">Recognized Translator providing vital knowledge in local languages[cite: 24, 146].</p>
+                </div>
+                <div class="bg-white/10 p-6 rounded-xl border border-white/20">
+                    <h4 class="font-bold text-xl mb-2">UNICEF & UNHCR</h4>
+                    <p class="text-sm text-gray-200">Certified in GBV survivor support and Children's Rights[cite: 120, 134].</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- PROJECTS -->
-<section id="projects" class="py-20 bg-gray-100 px-4">
-  <div class="max-w-6xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-12">Projects & Experience</h2>
-    <p class="text-gray-600 max-w-2xl mx-auto">
-      Academic, self-learning, and humanitarian-based projects combining technology and impact.
-    </p>
-  </div>
-</section>
+    <section id="contact" class="py-20 px-4">
+        <div class="max-w-3xl mx-auto text-center space-y-8">
+            <h2 class="text-3xl font-bold">Get in Touch</h2>
+            <p class="text-gray-600">I am currently seeking opportunities to resume my engineering studies and contribute to intelligent automation projects.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="mailto:monzerabdo08@gmail.com" class="flex items-center gap-3 justify-center bg-gray-100 px-6 py-4 rounded-xl hover:bg-gray-200 transition">
+                    <i class="fas fa-envelope text-blue-600"></i>
+                    <span class="font-semibold">monzerabdo08@gmail.com [cite: 2]</span>
+                </a>
+                <div class="flex items-center gap-3 justify-center bg-gray-100 px-6 py-4 rounded-xl">
+                    <i class="fas fa-phone text-blue-600"></i>
+                    <span class="font-semibold">+20 102 545 5738 [cite: 2]</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- CONTACT -->
-<section id="contact" class="py-20 px-4">
-  <div class="max-w-3xl mx-auto text-center">
-    <h2 class="text-3xl font-bold mb-6">Contact</h2>
-    <p class="text-gray-600 mb-8">
-      Open to academic opportunities, scholarships, and engineering programs.
-    </p>
-    <div class="flex flex-col md:flex-row gap-6 justify-center">
-      <a href="mailto:monzerabdo08@gmail.com" class="bg-gray-100 px-6 py-4 rounded-xl shadow">
-        <i class="fa-solid fa-envelope text-blue-600"></i> monzerabdo08@gmail.com
-      </a>
-      <div class="bg-gray-100 px-6 py-4 rounded-xl shadow">
-        <i class="fa-solid fa-phone text-blue-600"></i> +20 102 545 5738
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="py-8 text-center text-gray-400 text-sm border-t">
-  © 2026 Monzer Mohamed
-</footer>
+    <footer class="py-10 text-center text-gray-400 text-sm border-t">
+        &copy; 2026 Monzer Mohamed. Designed for Excellence.
+    </footer>
 
 </body>
 </html>
